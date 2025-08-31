@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Food</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+   
+    <div class="container mx-auto p-6">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Order Your Favorite Food</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-4 rounded-lg shadow-md">
+                <img src="img/category/burger.jpg" alt="Burger" class="w-full h-40 object-cover rounded-lg">
+                <h3 class="text-xl font-semibold mt-2">Cheese Burger</h3>
+                <p class="text-gray-600">Delicious and juicy burger with cheese.</p>
+                <p class="font-bold text-lg mt-2">$5.99</p>
+                <button class="mt-3 w-full bg-orange-500 text-white p-2 rounded-lg hover:bg-orange-600 transition" onclick="addToCart('Cheese Burger', 5.99)">Add to Cart</button>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow-md">
+                <img src="img/category/pizza.jpg" alt="Pizza" class="w-full h-40 object-cover rounded-lg">
+                <h3 class="text-xl font-semibold mt-2">Pepperoni Pizza</h3>
+                <p class="text-gray-600">Hot and cheesy pizza loaded with pepperoni.</p>
+                <p class="font-bold text-lg mt-2">$8.99</p>
+                <button class="mt-3 w-full bg-orange-500 text-white p-2 rounded-lg hover:bg-orange-600 transition" onclick="addToCart('Pepperoni Pizza', 8.99)">Add to Cart</button>
+            </div>
+        </div>
+        
+        <h2 class="text-2xl font-bold text-gray-800 mt-8">Cart Summary</h2>
+        <div id="cart" class="bg-white p-4 rounded-lg shadow-md mt-4">
+            <ul id="cart-items" class="list-disc pl-5"></ul>
+            <p id="total-price" class="font-bold text-lg mt-4">Total: $0.00</p>
+        </div>
+    </div>
+    
+    <script>
+        let cart = [];
+        function addToCart(item, price) {
+            cart.push({ item, price });
+            updateCart();
+        }
+        function updateCart() {
+            let cartList = document.getElementById('cart-items');
+            let totalPrice = document.getElementById('total-price');
+            cartList.innerHTML = '';
+            let total = 0;
+            cart.forEach(food => {
+                let li = document.createElement('li');
+                li.textContent = `${food.item} - $${food.price.toFixed(2)}`;
+                cartList.appendChild(li);
+                total += food.price;
+            });
+            totalPrice.textContent = `Total: $${total.toFixed(2)}`;
+        }
+    </script>
+</body>
+</html>

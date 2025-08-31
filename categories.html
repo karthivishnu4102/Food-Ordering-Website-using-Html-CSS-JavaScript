@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery Website</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- Fontawesome CSS -->
+    <link rel="stylesheet" href="css/font-awesome/css/font-awesome.css">
+    <!-- Hover CSS -->
+    <link rel="stylesheet" href="css/hover-min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Section Start -->
+    <header class="navbar">
+        <nav id="site-top-nav" class="navbar-menu navbar-fixed-top">
+            <div class="container">
+                <!-- logo -->
+                <div class="logo">
+                    <a href="index.html" title="Logo">
+                        <img src="img/logo.png" alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+                <!-- Main Menu -->
+                <div class="menu text-right">
+                    <ul>
+                        <li><a class="hvr-underline-from-center" href="index.html">Home</a></li>
+                        <li><a class="hvr-underline-from-center" href="categories.html">Categories</a></li>
+                        <li><a class="hvr-underline-from-center" href="foods.html">Foods</a></li>
+                        <li><a class="hvr-underline-from-center" href="order.html">Order</a></li>
+                        <li><a class="hvr-underline-from-center" href="contact.html">Contact</a></li>
+                        <li><a class="hvr-underline-from-center" href="login.html">Login</a></li>
+                        <li>
+                            <a id="shopping-cart" class="shopping-cart">
+                                <i class="fa fa-cart-arrow-down"></i>
+                                <span class="badge">4</span>
+                            </a>
+                            <div id="cart-content" class="cart-content">
+                                <h3 class="text-center">Shopping Cart</h3>
+                                <table class="cart-table" border="0">
+                                    <tr>
+                                        <th>Food</th>
+                                        <th>Name</th>
+                                        <th>Price</th>
+                                        <th>Qty</th>
+                                        <th>Total</th>
+                                        <th>Action</th>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="img/food/p1.jpg" alt="Food"></td>
+                                        <td>Pizza</td>
+                                        <td>$ 8.00</td>
+                                        <td>1</td>
+                                        <td>$ 8.00</td>
+                                        <td><a href="#" class="btn-delete">&times;</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="img/food/s1.jpg" alt="Food"></td>
+                                        <td>Sandwich</td>
+                                        <td>$ 8.00</td>
+                                        <td>1</td>
+                                        <td>$ 8.00</td>
+                                        <td><a href="#" class="btn-delete">&times;</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="img/food/b1.jpg" alt="Food"></td>
+                                        <td>Burder</td>
+                                        <td>$ 8.00</td>
+                                        <td>1</td>
+                                        <td>$ 8.00</td>
+                                        <td><a href="#" class="btn-delete">&times;</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th colspan="4">Total</th>
+                                        <th>$24.00$</th>
+                                        <th></th>
+                                    </tr>
+                                </table>
+                                <a href="order.html" class="btn-primary">Confirm Order</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Navigation Section End -->
+
+    <!-- Category Section Start -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="text-center">Explore Foods</h2>
+            <div class="heading-border"></div>
+
+            <div class="grid-3">
+                <a href="category-foods.html">
+                    <div class="float-container">
+                        <img src="img/category/pizza.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Pizza</h3>
+                    </div>
+                </a>
+                <a href="category-foods.html">
+                    <div class="float-container">
+                        <img src="img/category/sandwich.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Sandwich</h3>
+                    </div>
+                </a>
+                <a href="category-foods.html">
+                    <div class="float-container">
+                        <img src="img/category/burger.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Burger</h3>
+                    </div>
+                </a>
+                <a href="category-foods.html">
+                    <div class="float-container">
+                        <img src="https://rp-media.faasos.io/catalog/images/QF5UYHUVDYOU.jpeg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Cheese Chicken burger</h3>
+                    </div>
+                </a>
+                <a href="category-foods.html">
+                    <div class="float-container">
+                        <img src="https://rp-media.faasos.io/catalog/images/AFP5IO2ZJPB3.jpeg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">MeatburstMac N Cheese pasta</h3>
+                    </div>
+                </a>
+                <a href="category-foods.html">
+                    <div class="float-container">
+                        <img src="https://rp-media.faasos.io/catalog/images/SHMQLNOHZP4Q.jpeg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Butter Chicken lasagna</h3>
+                    </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/XQDEIZPKD0LJ.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Paneer Tikka Quesadilla</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/AHEITHWIAURZ.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Mughlai Masti Mac N Cheese Pasta </h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/WVTE76P16R.jpeg?d=375&tr=w-0.5,h-0.5" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">BOGO - 2 Lasagnas (Serves 2)</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/D2AQUC7ZHUX5.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Veg Lasagne Combo (Save 10% Extra)</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/B6QQHGANTQMZ.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Veg Fusion Fiesta (Save 10% Extra)</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/R3FVXOEDKHCE.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Pasta+Starter (Non-Veg)</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="./Fried chicken.jpg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Fried Chicken</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="./combo.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Combo Offer</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://product-assets.faasos.io/eatsure_cms/production/1f1c486c-7a64-461a-bf11-ebb8ed54fcfc.jpg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Cakes by Brownie Heaven</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/0XGEATHKMVMJ.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Chocolate Overload Cake</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/HFYRQ9PS5GR3.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Fresh Cream Chocolate Cake 500gms</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/SSUAV5FKJSC1.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Hazelnut Truffle Cake</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/CBSMUKLAK5HQ.jpeg?d=375&tr=w-0.5,h-0.5" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Lucknowi Mutton Kefta Mini Biryani</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/KW7DV1MCDIDA.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Lucknowi Egg mini Biryani</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/JQPTC63PQEQR.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Hyderabadi Mutton Kefta Mini Biryani</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/9PPXLCJULJ.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Hyderabadi Mini Reshmi Chicken Biryani</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/GNHO37XMAWGL.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Dragonfire Margherita Medium Pizza</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/LNXW2A6XYVGQ.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Chicken Shawarma Medium PizzaChicken Shawarma Medium Pizza</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/S9KA007SI4X1.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Exotic Veggie Garden Delight Medium Pizza</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/OX7BBH0NYWQG.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Chicken Kebab Kaboodle</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/YBCQUOXD8PWW.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Alphonso Mango Ice Cream</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/200NQR139HU7.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Chocolate Ice Cream (Pack of 2)</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/AO7CHZADO97C.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Ice Cream Pack of 4</h3>
+                        </div>
+                    </a>
+                    <a href="category-foods.html">
+                        <div class="float-container">
+                            <img src="https://rp-media.faasos.io/catalog/images/64VB24EZWRJC.jpeg" class="img-responsive" alt="">
+                            <h3 class="float-text text-white">Belgian Chocolate Ice Cream + Choco Mud Jar</h3>
+                        </div>
+                    </a>
+            </div>
+        </div>
+    </section>
+    <!-- Category Section End -->
+
+    <!-- Footer Section Start -->
+    <section class="footer">
+        <div class="container">
+            <div class="grid-3">
+                <div class="text-center">
+                    <h3>About Us</h3><br>
+                    <p>Welcome to Spicyheat, your ultimate destination for delicious and convenient food delivery! We believe that great food should be just a click away, whether you're craving a quick bite, a hearty meal, or a gourmet feast.</p>
+                </div>
+                <div class="texr-center">
+                    <h3>Site Map</h3><br>
+                    <div class="site-links">
+                        <a href="categories.html">Categories</a>
+                        <a href="foods.html">Foods</a>
+                        <a href="order.html">Order</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="login.html">Login</a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h3>Social Links</h3><br>
+                    <div class="social">
+                        <ul>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/facebook-new.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/fluency/48/null/instagram-new.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/twitter--v1.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/linkedin-circled--v1.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/youtube-play.png"/></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Section End -->
+
+    <!-- Copyright Section start -->
+    <section class="copyright">
+        <div class="container text-center">
+            <p>All rights reserved. Design By <a href="#">Code Arcade</a></p>
+        </div>
+        <a id="back-to-top" class="btn-primary">
+            <i class="fa fa-angle-double-up"></i>
+        </a>
+    </section>
+    <!-- Copyright Section End -->
+
+    <!-- JQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <!-- Jquery UI -->
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.js"></script>
+    <!-- Custom JS -->
+    <script src="js/custom.js"></script>
+</body>
+</html>
